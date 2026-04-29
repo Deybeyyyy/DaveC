@@ -1,5 +1,5 @@
 # DaveC
-# Hi, I'm [Your Name]
+# Hi, I'm [DaveC]
 
 🎓 IT Student  
 💻 Currently learning: PHP, MySQL, HTML, CSS  
