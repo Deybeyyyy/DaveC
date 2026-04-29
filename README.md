@@ -1,9 +1,8 @@
-# DaveC
 # Hi, I'm DaveC
 
-🎓 IT Student  
-💻 Currently learning: PHP, MySQL, HTML, CSS  
-🚀 Goal: Become a skilled developer and build real-world systems  
+IT Student  
+Currently learning: PHP, MySQL, HTML, CSS  
+Goal: Become a skilled developer and build real-world systems  
 
 ## 📚 What I'm focusing on
 - Web Development (PHP + MySQL)
